@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>TagLyra</title>
+        <item>
+            <title>0.6.0</title>
+            <pubDate>Fri, 07 Aug 2026 15:02:00 +0200</pubDate>
+            <sparkle:version>179</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/MAXR1K3/TagLyra-Releases/releases/download/v0.6.0-beta.179/TagLyra-0.6.0-179.dmg" length="4497511" type="application/octet-stream" sparkle:edSignature="YL6W7UjDhLfcVDE/8PNBp4z1Bnky63BORN2/Wpigkia+CvEmnd53ugXICJAtXJUJ1cIn5Ry/ulCKxg7kCHbBAQ=="/>
+        </item>
+    </channel>
+</rss>
