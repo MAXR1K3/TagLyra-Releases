@@ -4,12 +4,12 @@
         <title>TagLyra</title>
         <item>
             <title>0.6.0</title>
-            <pubDate>Fri, 07 Aug 2026 15:04:30 +0200</pubDate>
-            <sparkle:version>180</sparkle:version>
+            <pubDate>Tue, 08 Sep 2026 14:28:16 +0200</pubDate>
+            <sparkle:version>192</sparkle:version>
             <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/MAXR1K3/TagLyra-Releases/releases/download/v0.6.0-beta.180/TagLyra-0.6.0-180.dmg" length="4497454" type="application/octet-stream" sparkle:edSignature="FOaBFXGsaoSiE3UupV3Rqo6pR7NVCqnJO7l3WQsu1qzxg61O5E+qGFATbhhk1d+rdMeJwu4Z2u6xvLPM+cbCBQ=="/>
+            <enclosure url="https://github.com/MAXR1K3/TagLyra-Releases/releases/download/v0.6.0-beta.192/TagLyra-0.6.0-192.dmg" length="5681974" type="application/octet-stream" sparkle:edSignature="TdMZi2lVw+dTHDgQjssAMHPu/POMzO85nFUe4EuEG80aZAVDgto5X52Xj6hCmWntTQstC9u6DBRB0x1NbEBHDQ=="/>
         </item>
     </channel>
 </rss>
